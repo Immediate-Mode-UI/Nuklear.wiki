@@ -5,3 +5,5 @@
             /* event handling */
         }
 ```
+
+![](http://i.imgur.com/EWyBDWx.png)
