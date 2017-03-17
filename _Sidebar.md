@@ -8,5 +8,8 @@
 * [[Label]]
 * [[Button]]
 
+### Layout
+* [[Row]]
+
 ### Samples
 * [[Hello World]]
