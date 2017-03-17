@@ -1,1 +1,1 @@
-[Getting Started on Mac](https://github.com/vurtun/nuklear/wiki/Getting-Started---Mac-OS-X)
+The wiki is a work in progress
