@@ -5,6 +5,7 @@
 * [[Basic Concepts in Nuklear]]
 
 ### Controls
+* [[Window]]
 * [[Label]]
 * [[Button]]
 * [[Slider]]
