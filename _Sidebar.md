@@ -8,7 +8,6 @@
 * [[Window]]
 * [[Label]]
 * [[Button]]
-* [[Text Input]]
 * [[Checkbox]]
 * [[Radio]]
 * [[Selectable]]
