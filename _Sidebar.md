@@ -7,6 +7,8 @@
 ### Controls
 * [[Label]]
 * [[Button]]
+* [[Slider]]
+* [[Text Input]]
 
 ### Layout
 * [[Row]]
