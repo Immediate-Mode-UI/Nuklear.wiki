@@ -13,3 +13,6 @@
 
 ### Samples
 * [[Hello World]]
+
+### Guides
+* [[Getting Started on Mac]]
