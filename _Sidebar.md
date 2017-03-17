@@ -15,6 +15,13 @@
 * [[Slider]]
 * [[Progress Bar]]
 * [[Color Picker]]
+* [[Property]]
+* [[Text Edit]]
+* [[Chart]]
+* [[Combobox]]
+* [[Contextual]]
+* [[Tooltip]]
+* [[Menu]]
 
 ### Layout
 * [[Row]]
