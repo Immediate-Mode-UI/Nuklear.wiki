@@ -8,7 +8,6 @@
 * [[Window]]
 * [[Label]]
 * [[Button]]
-* [[Slider]]
 * [[Text Input]]
 * [[Checkbox]]
 * [[Radio]]
