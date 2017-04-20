@@ -56,7 +56,7 @@ config.range = &nk_font_japanese_glyph_ranges[0];
 
 **Step 5**
 
-Load font with customized config
+Load font with customized config. For SDL loader, as example:
 ```cpp
 nk_sdl_font_stash_begin(&atlas);
 struct nk_font *font = nk_font_atlas_add_from_file(atlas, "path_to_your_font", 14, &config);
