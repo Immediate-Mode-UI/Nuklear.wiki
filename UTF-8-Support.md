@@ -80,6 +80,7 @@ In MS Visual Studio there is problem. As stated [here](http://www.nubaria.com/en
 To resolve this problem, i find at least 3 solutions:  
 * store all UTF-8 encoded strings in separate file(s) (with UTF-8 encoding) and load it at runtime
 ```cpp
+// Load single string from file
 FILE* file = fopen("utf8string.txt", "r"); // open file
 char text[20];                             // create buffer for string
 fscanf(file, "%s", text);                  // read chars from file to buffer
