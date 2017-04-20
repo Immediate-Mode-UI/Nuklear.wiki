@@ -32,6 +32,7 @@
 
 ### Guides
 * [[Getting Started on Mac]]
+* [[UTF-8 Support]]
 
 ### Renderers
 * [[SDL OpenGL 2)]]
