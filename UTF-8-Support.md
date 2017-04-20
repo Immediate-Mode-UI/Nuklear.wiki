@@ -16,6 +16,7 @@ const nk_rune nk_font_japanese_glyph_ranges[] = {
     0
 };
 ```
+Glyphs ranges for different languages and variedsymbol you can find [there](http://www.unicode.org/charts/)
 Nuklear have some functions for creating glyph codepoint's by default:
 * `nk_font_chinese_glyph_ranges()` for Chinese
 * `nk_font_cyrillic_glyph_ranges()` for Cirillic
@@ -40,9 +41,9 @@ config.range = &nk_font_japanese_glyph_ranges[0];
 5) Load font with customized config
 ```cpp
 nk_sdl_font_stash_begin(&atlas);
-struct nk_font *ubuntu = nk_font_atlas_add_from_file(atlas, "path_to_your_font", 14, &config);
+struct nk_font *font = nk_font_atlas_add_from_file(atlas, "path_to_your_font", 14, &config);
 nk_sdl_font_stash_end();
-nk_style_set_font(ctx, &ubuntu->handle);
+nk_style_set_font(ctx, &font->handle);
 ```
 Thats all! Now you can use UTF-8 encoding symbols in your's apps.
 ```cpp
