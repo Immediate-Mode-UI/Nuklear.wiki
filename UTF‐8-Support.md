@@ -25,7 +25,7 @@ const nk_rune nk_font_japanese_glyph_ranges[] = {
 
    Nuklear have some functions for creating glyph codepoint's by default:
 * `nk_font_chinese_glyph_ranges()` for Chinese
-* `nk_font_cyrillic_glyph_ranges()` for Cirillic
+* `nk_font_cyrillic_glyph_ranges()` for Cyrillic
 * `nk_font_korean_glyph_ranges()` for Korean
 
 **Step 3**
