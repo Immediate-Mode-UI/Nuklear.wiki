@@ -13,7 +13,8 @@ const nk_rune nk_font_japanese_glyph_ranges[] = {
     0x0370, 0x03FF, // Greek and Coptic
     0xFF00, 0xFFEF, // Halfwidth and Fullwidth Forms
     0x4E00, 0x9FFF, // CJK Unified Ideographs
-    0};
+    0
+};
 ```
 Nuklear have some functions for creating glyph codepoint's by default:
 * `nk_font_chinese_glyph_ranges()` for Chinese
