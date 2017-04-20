@@ -1,8 +1,10 @@
 One of Nuklear significant features is UTF-8 support.
 For use it you may complete several steps:
-1) Obtain font, which contain characters you may use.
+**Step 1**
 
-2) Create glyph range table for your language. As [example](https://gist.github.com/vaiorabbit/e36c7c04f7f3dddadf14653f31eb3faf) for Japanese (thanks to [vaiorabbit](https://gist.github.com/vaiorabbit)):
+Obtain font, which contain characters you may use.
+
+2 Create glyph range table for your language. As [example](https://gist.github.com/vaiorabbit/e36c7c04f7f3dddadf14653f31eb3faf) for Japanese (thanks to [vaiorabbit](https://gist.github.com/vaiorabbit)):
 ```cpp
 const nk_rune nk_font_japanese_glyph_ranges[] = {
     0x0020, 0x00FF,
