@@ -22,7 +22,8 @@ Nuklear have some functions for creating glyph codepoint's by default:
 * `nk_font_korean_glyph_ranges()` for Korean
 
 3. Create nk_font_config structure:
-```cpp struct nk_font_config config = nk_font_config(14);
+```cpp
+struct nk_font_config config = nk_font_config(14);
 config.oversample_h = 1;
 config.oversample_v = 1;
 ```
