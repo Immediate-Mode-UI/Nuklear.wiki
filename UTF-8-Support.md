@@ -17,10 +17,10 @@ const nk_rune nk_font_japanese_glyph_ranges[] = {
 };
 ```
 Glyphs ranges for different languages and variedsymbol you can find [there](http://www.unicode.org/charts/).  
->Nuklear have some functions for creating glyph codepoint's by default:
->* `nk_font_chinese_glyph_ranges()` for Chinese
->* `nk_font_cyrillic_glyph_ranges()` for Cirillic
->* `nk_font_korean_glyph_ranges()` for Korean
+Nuklear have some functions for creating glyph codepoint's by default:
+* `nk_font_chinese_glyph_ranges()` for Chinese
+* `nk_font_cyrillic_glyph_ranges()` for Cirillic
+* `nk_font_korean_glyph_ranges()` for Korean
 
 3) Create nk_font_config structure:
 ```cpp
