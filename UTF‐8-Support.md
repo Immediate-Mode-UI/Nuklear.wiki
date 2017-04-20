@@ -80,18 +80,21 @@ In MS Visual Studio there is problem. As stated [there](http://www.nubaria.com/e
 To resolve this problem, i find at least 2 solutions:  
 * store all UTF-8 encoded strings in separate file(s) (with UTF-8 encoding) and load it at runtime
 ```cpp
-FILE* file = fopen("test.txt", "r");
-char text[20];
-fscanf(file, "%s", text);
-fclose(file);
+FILE* file = fopen("utf8string.txt", "r"); // open file
+char text[20];                             // create buffer for string
+fscanf(file, "%s", text);                  // read chars from file to buffer
+fclose(file);                              // close file
 
 if (nk_button_label(ctx, text))
     fprintf(stdout, "button pressed\n");
 ```
 * going to "Save As..." and selecting "Save With Encoding..." and selecting "UTF-8 without signature"
-* if you use Visual Studio with installed C++ compiler with C++17 features support (at least Visual Studio 2017 support it, need info about others) you can use u8 literal before string
+* if you use Visual Studio with installed C++ compiler with C++17 features support (at least Visual Studio 2017, need info about others) you can use u8 literal before string
 ```cpp
 if (nk_button_label(ctx, u8"Кнопка"))
     fprintf(stdout, "button pressed\n");
 ```
+
+You may find other solutions in Google, I think. **Don't forget tell us about them!**
+
 ![UTF-8 Demo](http://i.imgur.com/JdfNjig.png)
