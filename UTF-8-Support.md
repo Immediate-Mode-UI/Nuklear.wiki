@@ -22,10 +22,11 @@ Nuklear have some functions for creating glyph codepoint's by default:
 * `nk_font_korean_glyph_ranges()` for Korean
 
 3. Create nk_font_config structure:
-`struct nk_font_config config = nk_font_config(14);`
-`config.oversample_h = 1;`
-`config.oversample_v = 1;`
-
+```cpp
+struct nk_font_config config = nk_font_config(14);
+config.oversample_h = 1;
+config.oversample_v = 1;
+```
 4. Set glyph range table to config
 * for built-in functions
 `config.range = nk_font_cyrillic_glyph_ranges();`
@@ -33,11 +34,14 @@ Nuklear have some functions for creating glyph codepoint's by default:
 `config.range = &nk_font_japanese_glyph_ranges[0];`
 
 5. Load font with customized config
-`nk_sdl_font_stash_begin(&atlas);`
-`struct nk_font *ubuntu = nk_font_atlas_add_from_file(atlas, "path_to_your_font", 14, &config);`
-`nk_sdl_font_stash_end();`
-`nk_style_set_font(ctx, &ubuntu->handle);`
-
+```cpp
+nk_sdl_font_stash_begin(&atlas);
+struct nk_font *ubuntu = nk_font_atlas_add_from_file(atlas, "path_to_your_font", 14, &config);
+nk_sdl_font_stash_end();
+nk_style_set_font(ctx, &ubuntu->handle);
+```
 Thats all! Now you can use UTF-8 encoding symbols in your's apps.
-`if (nk_button_label(ctx, u8"Кнопка"))`
-`    fprintf(stdout, "button pressed\n");`
+```cpp
+if (nk_button_label(ctx, u8"Кнопка"))
+    fprintf(stdout, "button pressed\n");
+```
