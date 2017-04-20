@@ -5,15 +5,15 @@ For use it you may complete several steps:
 2. Create glyph range table for your language. As [example](https://gist.github.com/vaiorabbit/e36c7c04f7f3dddadf14653f31eb3faf) for Japanese (thanks to [vaiorabbit](https://gist.github.com/vaiorabbit)):
 
     const nk_rune nk_font_japanese_glyph_ranges[] = {
-  0x0020, 0x00FF,
-  0x2200, 0x22FF, // Mathematical Operators
-  0x3000, 0x303F, // CJK Symbols and Punctuation
-  0x3040, 0x309F, // Hiragana
-  0x30A0, 0x30FF, // Katakana
-  0x0370, 0x03FF, // Greek and Coptic
-  0xFF00, 0xFFEF, // Halfwidth and Fullwidth Forms
-  0x4E00, 0x9FFF, // CJK Unified Ideographs
-  0};
+    0x0020, 0x00FF,
+    0x2200, 0x22FF, // Mathematical Operators
+    0x3000, 0x303F, // CJK Symbols and Punctuation
+    0x3040, 0x309F, // Hiragana
+    0x30A0, 0x30FF, // Katakana
+    0x0370, 0x03FF, // Greek and Coptic
+    0xFF00, 0xFFEF, // Halfwidth and Fullwidth Forms
+    0x4E00, 0x9FFF, // CJK Unified Ideographs
+    0};
 
 Nuklear have some functions for creating glyph codepoint's by default:
 * `nk_font_chinese_glyph_ranges()` for Chinese
