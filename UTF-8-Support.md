@@ -45,3 +45,4 @@ Thats all! Now you can use UTF-8 encoding symbols in your's apps.
 if (nk_button_label(ctx, u8"Кнопка"))
     fprintf(stdout, "button pressed\n");
 ```
+![UTF-8 Demo](http://imgur.com/JdfNjig)
