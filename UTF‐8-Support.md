@@ -36,6 +36,11 @@ struct nk_font_config config = nk_font_config(14);
 config.oversample_h = 1;
 config.oversample_v = 1;
 ```
+
+There due to comments in nuklear.h:  
+`14` - baked pixel height of the font;  
+`oversample_v`, `oversample_h` - some parameters, which must be set to 1 for rasterize at hight quality for sub-pixel position  
+>Can someone explain it better?
 **Step 4**
 
 Set glyph range table to config
@@ -57,9 +62,33 @@ struct nk_font *font = nk_font_atlas_add_from_file(atlas, "path_to_your_font", 1
 nk_sdl_font_stash_end();
 nk_style_set_font(ctx, &font->handle);
 ```
+Where `14` - font size.
+
 **Thats all!**
 
 Now you can use UTF-8 encoding symbols in your's apps.
+```cpp
+if (nk_button_label(ctx, "Кнопка"))
+    fprintf(stdout, "button pressed\n");
+```
+
+**NOTE!**  
+In MS Visual Studio there is problem. As stated [there](http://www.nubaria.com/en/blog/?p=289):  
+> If, for whatever reason, you want to have some hard-coded non-ASCII text within the source, you have to be aware that there is a very serious limitation: Visual Studio doesn’t support Unicode strings embedded in the source code. By default, Visual Studio saves all the source files in the local encoding specific to your system.
+
+To resolve this problem, i find at least 2 solutions:  
+* store all UTF-8 encoded strings in separate file(s) (with UTF-8 encoding) and load it at runtime
+```cpp
+FILE* file = fopen("test.txt", "r");
+char text[20];
+fscanf(file, "%s", text);
+fclose(file);
+
+if (nk_button_label(ctx, text))
+    fprintf(stdout, "button pressed\n");
+```
+* going to "Save As..." and selecting "Save With Encoding..." and selecting "UTF-8 without signature"
+* if you use Visual Studio with installed C++ compiler with C++17 features support (at least Visual Studio 2017 support it, need info about others) you can use u8 literal before string
 ```cpp
 if (nk_button_label(ctx, u8"Кнопка"))
     fprintf(stdout, "button pressed\n");
