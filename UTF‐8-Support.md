@@ -38,9 +38,10 @@ config.oversample_v = 1;
 ```
 
 There due to comments in nuklear.h:  
-`14` - baked pixel height of the font;  
-`oversample_v`, `oversample_h` - some parameters, which must be set to 1 for rasterize at hight quality for sub-pixel position  
+*`14` - baked pixel height of the font;  
+*`oversample_v`, `oversample_h` - some parameters, which must be set to 1 for rasterize at hight quality for sub-pixel position  
 >Can someone explain it better?
+
 **Step 4**
 
 Set glyph range table to config
