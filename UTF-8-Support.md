@@ -29,9 +29,13 @@ config.oversample_v = 1;
 ```
 4) Set glyph range table to config
 * for built-in functions
-`config.range = nk_font_cyrillic_glyph_ranges();`
+```cpp
+config.range = nk_font_cyrillic_glyph_ranges();
+```
 * for custom table
-`config.range = &nk_font_japanese_glyph_ranges[0];`
+```cpp
+config.range = &nk_font_japanese_glyph_ranges[0];
+```
 
 5) Load font with customized config
 ```cpp
@@ -45,4 +49,4 @@ Thats all! Now you can use UTF-8 encoding symbols in your's apps.
 if (nk_button_label(ctx, u8"Кнопка"))
     fprintf(stdout, "button pressed\n");
 ```
-![UTF-8 Demo](http://imgur.com/JdfNjig)
+![UTF-8 Demo](http://i.imgur.com/JdfNjig.png)
