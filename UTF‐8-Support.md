@@ -77,7 +77,7 @@ if (nk_button_label(ctx, "Кнопка"))
 In MS Visual Studio there is problem. As stated [there](http://www.nubaria.com/en/blog/?p=289):  
 > If, for whatever reason, you want to have some hard-coded non-ASCII text within the source, you have to be aware that there is a very serious limitation: Visual Studio doesn’t support Unicode strings embedded in the source code. By default, Visual Studio saves all the source files in the local encoding specific to your system.
 
-To resolve this problem, i find at least 2 solutions:  
+To resolve this problem, i find at least 3 solutions:  
 * store all UTF-8 encoded strings in separate file(s) (with UTF-8 encoding) and load it at runtime
 ```cpp
 FILE* file = fopen("utf8string.txt", "r"); // open file
