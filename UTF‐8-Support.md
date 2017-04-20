@@ -88,7 +88,7 @@ fclose(file);                              // close file
 if (nk_button_label(ctx, text))
     fprintf(stdout, "button pressed\n");
 ```
-* going to "Save As..." and selecting "Save With Encoding..." and selecting "UTF-8 without signature"
+* save source file(s) with UTF-8 encoded symbols with proper encoding by hand - going to "Save As..." and selecting "Save With Encoding..." and selecting "UTF-8 without signature"
 * if you use Visual Studio with installed C++ compiler with C++17 features support (at least Visual Studio 2017, need info about others) you can use u8 literal before string
 ```cpp
 if (nk_button_label(ctx, u8"Кнопка"))
