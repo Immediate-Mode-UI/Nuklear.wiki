@@ -2,10 +2,11 @@
 char buffer[256]; //must be out of the func of GuiMain()
 
 
-`void GuiInit() //this func shold be call before GuiMain() and keep it run 1 time`
-`{`
-   `strcpy(buffer, "This is some content"); //if u want to init a default text for the text edit`
-`}`
+void GuiInit(){ //this func shold be call before GuiMain() and keep it run 1 time
+
+   strcpy(buffer, "This is some content"); //if u want to init a default text for the text edit
+
+}
 
 
 void GuiMain(){
