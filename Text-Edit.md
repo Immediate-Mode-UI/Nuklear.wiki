@@ -1,4 +1,5 @@
 
+```C++
 char buffer[256]; //must be out of the func of GuiMain()
 
 
@@ -21,5 +22,6 @@ buffer, sizeof(buffer), nk_filter_ascii);//nk_filter_ascii Text Edit accepts tex
 nk_end(ctx);//end a nk_window
 
 }
+```
 
 
