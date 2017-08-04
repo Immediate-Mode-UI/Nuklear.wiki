@@ -1,3 +1,6 @@
+Radio is a special form of Checkbox. You can use it when you want the user to make an 'exclusive or' decision.
+Contrary to a simple Checkbox, which only outputs true or false, a Radio can Output more Options.
+
 ```c
 enum {EASY, HARD};
 static int op = EASY;
