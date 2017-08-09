@@ -1,5 +1,5 @@
 ```C++
-static int selected = nk_false; /* outside main cycle */
+static int selected = nk_true; /* outside main cycle */
 ```
 `...`
 ```C++
