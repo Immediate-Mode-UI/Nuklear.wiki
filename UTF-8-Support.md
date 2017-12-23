@@ -99,3 +99,11 @@ if (nk_button_label(ctx, u8"Кнопка"))
 You may find other solutions in Google, I think. **Don't forget tell us about them!**
 
 ![UTF-8 Demo](http://i.imgur.com/JdfNjig.png)
+
+**MSVS Update (2017-12-22)**
+
+I am using MSVS 2015 and this did the trick for me: [here](https://msdn.microsoft.com/en-us/library/mt708821.aspx)
+```C
+if (nk_button_label(context, "嗨")) {}
+```
+![UTF-8 Demo](https://user-images.githubusercontent.com/25571614/34315643-8c03804c-e737-11e7-918c-7f1885ca2351.PNG)
