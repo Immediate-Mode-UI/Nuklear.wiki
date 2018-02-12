@@ -8,3 +8,17 @@
 ```
 
 ![](http://i.imgur.com/l8Ns5y2.png)
+
+If you use the NK_WINDOW_CLOSABLE the end user will be able to close the window, you can check to see if a window has been closed and even re-open (or show) a window.
+
+
+This trivial example add to a counter when the window has been closed by the user, after a short while the window is then shown again.
+```c
+        if (nk_window_is_hidden(&ctx, "Nuklear")) {
+		closeCount++;
+		if (closeCount > 120) {
+			closeCount = 0;
+			nk_window_show(&ctx, "Nuklear", NK_SHOWN);
+		}
+	}
+```
