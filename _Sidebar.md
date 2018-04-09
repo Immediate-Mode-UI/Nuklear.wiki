@@ -40,6 +40,7 @@
 * [[SFML (OpenGL 2)]]
 * [[SFML (OpenGL 3)]]
 * [[Allegro 5]]
+* [[D3D 9]]
 * [[D3D 11]]
 * [[GDI]]
 * [[GDIP]]
