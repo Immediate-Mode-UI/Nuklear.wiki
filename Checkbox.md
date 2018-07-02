@@ -1,4 +1,4 @@
-`IntBuffer avctive; //0 or 1`
+`IntBuffer active; //0 or 1`
 
 `nk_checkbox_label(ctx, "Checkbox", active);`
 
