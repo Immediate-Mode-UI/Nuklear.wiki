@@ -143,4 +143,7 @@ while (running)
             nk_property_int(ctx, "Compression:", 0, &property, 100, 10, 1);
         }
         nk_end(ctx);
+ 
+        /* Draw */
+        nk_gdi_render(nk_rgb(30,30,30));
 ```
