@@ -3,7 +3,7 @@ The following parameters are needed for the progressbar
 ```C++
 nk_size currentValue = 45;
 nk_size maxValue = 100;
-nk_modify modifyable = NK_MODIFYABLE;
+nk_modify modifyable = NK_MODIFIABLE;
 ```
 
 `modifyable` can be `NK_FIXED` or `NK_MODIFIABLE`. If the modifier is set to `NK_MODIFIABLE` the user can change the value of the progress bar by clicking on it (like the slider)
