@@ -1,4 +1,4 @@
-This is a list of third-party integrations to use with nuklear.
+This is a list of third-party integrations for use with Nuklear.
 
 Name | Description
 ---- | -----------
