@@ -8,3 +8,4 @@ Name | Description
 [nuklear_sdl_12](https://github.com/RobLoach/nuklear_sdl_12) | [SDL 1.2](https://github.com/libsdl-org/SDL-1.2) support for Nuklear
 [NuklearDotNot](https://github.com/sbarisic/NuklearDotNet) | [.NET](https://en.wikipedia.org/wiki/.NET) bindings for Nuklear
 [nuklear-rust](https://github.com/snuk182/nuklear-rust) | [Rust](https://www.rust-lang.org/) bindings for Nuklear
+[twidgets](https://github.com/taiwins/twidgets) | Create [wayland](https://wiki.archlinux.org/title/wayland) widgets with Nuklear
