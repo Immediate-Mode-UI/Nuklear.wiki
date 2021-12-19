@@ -51,4 +51,5 @@
 * [[X11 (OpenGL 3)]]
 
 ### Contributions
+* [[Applications]]
 * [[Integrations]]
