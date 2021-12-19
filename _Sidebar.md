@@ -1,10 +1,4 @@
-## General Topics
-
-### Overview
-* [[Contributing]]
-* [[Basic Concepts in Nuklear]]
-
-### Controls
+## Controls
 * [[Window]]
 * [[Label]]
 * [[Button]]
@@ -22,19 +16,16 @@
 * [[Tooltip]]
 * [[Menu]]
 
-### Layout
+## Layout
 * [[Row]]
 * [[Group]]
 * [[Tree]]
 
-### Samples
-* [[Hello World]]
-
-### Guides
+## Guides
 * [[Getting Started on Mac]]
 * [[UTF-8 Support]]
 
-### Renderers
+## Renderers
 * [[SDL OpenGL 2)]]
 * [[SDL (OpenGL 3)]]
 * [[SFML (OpenGL 2)]]
@@ -50,6 +41,6 @@
 * [[X11 (OpenGL 2)]]
 * [[X11 (OpenGL 3)]]
 
-### Contributions
+## Contributions
 * [[Applications]]
 * [[Integrations]]
