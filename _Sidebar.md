@@ -51,5 +51,4 @@
 * [[X11 (OpenGL 3)]]
 
 ### Contributions
-* [[A Random Theme]]
-* [[Red Theme]]
+* [[Awesome Nuklear]]
