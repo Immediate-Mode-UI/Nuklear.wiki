@@ -9,3 +9,4 @@ Name | Description
 [NuklearDotNot](https://github.com/sbarisic/NuklearDotNet) | [.NET](https://en.wikipedia.org/wiki/.NET) bindings for Nuklear
 [nuklear-rust](https://github.com/snuk182/nuklear-rust) | [Rust](https://www.rust-lang.org/) bindings for Nuklear
 [twidgets](https://github.com/taiwins/twidgets) | Create [wayland](https://wiki.archlinux.org/title/wayland) widgets with Nuklear
+[nk.go](https://github.com/golang-ui/nuklear) | [Go](https://go.dev/) bindings for Nuklear
