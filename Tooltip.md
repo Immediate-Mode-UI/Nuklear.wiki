@@ -1,3 +1,4 @@
+# Tooltips
 Tooltips can be used to display pop-up information. There are two ways to create tooltips: 
 
 * `nk_tooltip_begin(...)` with `nk_tooltip_end(...)` 
@@ -8,6 +9,7 @@ The easiest way to use one is with `nk_tooltip(...)` like so:
 nk_tooltip(ctx, "This is a tooltip");
 ```
 
+## Examples
 Here's an example of a window with a tooltip that shows up when hovering text:
 ```c
 static void scratchpad(struct nk_context *ctx, struct media *media) {
