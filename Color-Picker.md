@@ -4,7 +4,9 @@ The Color Picker is useful for selecting colors and all other coloring needs. Yo
 struct nk_colorf my_color = {0.8f, 0.3f, 0.2f, 1.0f};
 my_color = nk_color_picker(ctx, my_color, NK_RGBA);
 ```
+It takes an `nk_colorf` and `nk_color_format` as parameter (the display color) and returns an `nk_colorf` with the newly selected color.
 
+## Examples
 Heres an example of a window with a color picker that changes the color of some text:
 ```c
 static void scratchpad(struct nk_context *ctx, struct media *media) {
