@@ -1,4 +1,7 @@
 # The combobox
+![Combobox1](https://i.imgur.com/P94bTAO.png)
+
+## Description
 A combobox can be used to display a list of selectable items. You can create one with `nk_combobox(...)`:
 ```c
   static const char *my_options[] = {"Option 1", "Option 2"};   // The options we want to display
