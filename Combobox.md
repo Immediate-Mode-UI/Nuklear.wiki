@@ -19,7 +19,7 @@ It takes a couple of parameters:
 ## Examples:
 heres an example of a combobox and a text item that displays the selected item:
 ```c
-static void scratchpad(struct nk_context *ctx, struct media *media) {
+static void scratchpad(struct nk_context *ctx) {
   nk_style_set_font(ctx, &media->font_20->handle);
   static const char *my_options[] = {"Option 1", "Option 2", "Option 3", "Option 4"}; // The options we want to display
   static int selected_item_index = 0;    // Selected item index
