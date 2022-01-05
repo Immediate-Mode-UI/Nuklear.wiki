@@ -29,4 +29,4 @@ And viola!
 ![Color Picker](https://i.imgur.com/8IHyoMQ.gif)
 
 ## Note
-The colorpicker takes an `nk_colorf` (0-1, float) for coloring. Some components, like the text in the example above, need an `nk_color` which is in a different format (0-255, byte). `nk_rgb_cf(...)` will take an nk_colorf and return a corresponding nk_color for your.
+The colorpicker takes an `nk_colorf` (0-1, float) for coloring. Some components, like the text in the example above, need an `nk_color` which is in a different format (0-255, byte). `nk_rgb_cf(...)` will take an nk_colorf and return a corresponding nk_color for you.
