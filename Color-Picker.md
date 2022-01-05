@@ -1,4 +1,7 @@
 # Color Picker
+![colorpicker1](https://i.imgur.com/I1AOvl5.png)
+
+## Description
 The Color Picker is useful for selecting colors and all other coloring needs. You can create one with `nk_color_picker(...)`:
 ```c
 struct nk_colorf my_color = {0.8f, 0.3f, 0.2f, 1.0f};
