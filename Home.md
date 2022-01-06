@@ -19,6 +19,7 @@ In general, the [demo folder](https://github.com/Immediate-Mode-UI/Nuklear/tree/
   * [Layout](#Layout)
   * [Input](#Input)
   * [Images](#Images)
+  * [Skinning](#Skinning)
 * [Gallery](#Gallery)
 
 # General
@@ -74,6 +75,9 @@ You can position your components using different layout techniques:
 ## Images
 Various components support images (buttons, labels, comboboxes). There is also the more generic `nk_draw_image`:
 * [Image]()
+
+## Skinning
+You can change the look and feel of nuklear to whatever you like. Take a look at the [skinning](https://github.com/Immediate-Mode-UI/Nuklear/blob/master/example/skinning.c) example to see how. In short, you can access the `nk_context.style` variable to change the look and feel of various components. 
 
 # Gallery
 See https://github.com/Immediate-Mode-UI/Nuklear/issues/251 for some user submitted content.
