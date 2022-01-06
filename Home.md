@@ -1,1 +1,86 @@
-The wiki is a work in progress
+_The wiki is a work in progress_
+
+Welcome to the Nuklear wiki. Here you will find links to all documentation. If you want to learn more about the available components see the sidebar, which has them all listed out. 
+
+If you are starting out and unsure what to do we recommend the following: 
+1. Follow one of the getting started guides. If your platform is not there yet, try looking at another guide. Most of the setup is pretty generic.
+2. Once you have a window up and running, go through the [features](#Features) and try adding components to get a feel for how Nuklear works.
+
+In general, the demo folder should contain enough example code to get you started if you are familiar with C/C++.
+
+# Contents
+* [General](#General)
+  * [Backends](#Backends)
+  * [Getting started](#Getting-started)
+  * [Community](#Community)
+* [Features](#Features)
+  * [Basics](#Basics)
+  * [Display elements](#Display-elements)
+  * [Layout](#Layout)
+  * [Input](#Input)
+  * [Images](#Images)
+* [Gallery](#Gallery)
+
+# General
+## Backends
+Nuklear is a backend agnostic library, which means you need to provide a backend(opengl, vulkan, sdl, glfw, etc) and some plumbing for nuklear before you can actually display things on the screen. 
+* In de [demo](https://github.com/Immediate-Mode-UI/Nuklear/tree/master/demo) folder you will find examples for some of the most popular backends. You can use these files to easily integrate Nuklear in your existing project, or copy/learn whats needed. 
+* In the [Getting started](#Getting-started) section you will find guides on how to setup nuklear with a backend from scratch _(note: these guides are still in the making)_.
+
+### What does a backend need to provide
+_in progress_
+
+A backend needs to do a couple of things:
+* provide input, which you need to feed Nuklear
+* provide rendering capabilities. 
+
+
+## Getting started
+* [Getting started with GLFW3 backend on Mac](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Getting-Started-on-Mac)
+
+
+## Community
+* [Github issues page](https://github.com/Immediate-Mode-UI/Nuklear/issues) for bug reports, feature requests, idea's, etc. 
+* [Discord](https://discord.gg/r27Ze67R) for general discussion
+
+# Features
+## Basics
+[Creating a window](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Window)
+
+## Display elements:
+* [Label & Text](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Label)
+* [Progressbar](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Progress-Bar)
+* [Charts](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Chart)
+* [Menu](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Menu)
+* [Context menu](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Contextual)
+* [Tooltip](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Tooltip)
+
+## Layout
+You can position your components using different layout techniques:
+* [Rows](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Row)
+* [Groups](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Group)
+* [Tree](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Tree)
+
+
+## Input
+* [Button](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Button)
+* [Checkbox](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Checkbox)
+* [Radiobutton](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Radio)
+* [Slider](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Slider)
+* [Color Picker](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Color-Picker)
+* [Text input](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Text-Edit)
+* [Combobox](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Combobox)
+
+## Images
+Various components support images (buttons, labels, comboboxes). There is also the more generic `nk_draw_image`:
+* [Image]()
+
+# Gallery
+See https://github.com/Immediate-Mode-UI/Nuklear/issues/251 for some user submitted content.
+
+![screenshot](https://cloud.githubusercontent.com/assets/8057201/11761525/ae06f0ca-a0c6-11e5-819d-5610b25f6ef4.gif)
+![screen](https://cloud.githubusercontent.com/assets/8057201/13538240/acd96876-e249-11e5-9547-5ac0b19667a0.png)
+![screen2](https://cloud.githubusercontent.com/assets/8057201/13538243/b04acd4c-e249-11e5-8fd2-ad7744a5b446.png)
+![node](https://cloud.githubusercontent.com/assets/8057201/9976995/e81ac04a-5ef7-11e5-872b-acd54fbeee03.gif)
+![skinning](https://cloud.githubusercontent.com/assets/8057201/15991632/76494854-30b8-11e6-9555-a69840d0d50b.png)
+![gamepad](https://cloud.githubusercontent.com/assets/8057201/14902576/339926a8-0d9c-11e6-9fee-a8b73af04473.png)
