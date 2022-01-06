@@ -10,8 +10,8 @@ In general, the [demo folder](https://github.com/Immediate-Mode-UI/Nuklear/tree/
 
 # Contents
 * [General](#General)
-  * [Backends](#Backends)
   * [Getting started](#Getting-started)
+  * [Backends](#Backends)
   * [Community](#Community)
 * [Features](#Features)
   * [Basics](#Basics)
@@ -23,6 +23,11 @@ In general, the [demo folder](https://github.com/Immediate-Mode-UI/Nuklear/tree/
 * [Gallery](#Gallery)
 
 # General
+
+## Getting started
+* [Getting started with GLFW3 backend on Mac](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Getting-Started-on-Mac)
+
+
 ## Backends
 Nuklear is a backend agnostic library, which means you need to provide a backend(opengl, vulkan, sdl, glfw, etc) and some plumbing for nuklear before you can actually display things on the screen. 
 * In de [demo](https://github.com/Immediate-Mode-UI/Nuklear/tree/master/demo) folder you will find examples for some of the most popular backends. You can use these files to easily integrate Nuklear in your existing project, or copy/learn whats needed. 
@@ -34,10 +39,6 @@ _in progress_
 A backend needs to do a couple of things:
 * provide input, which you need to feed Nuklear
 * provide rendering capabilities. 
-
-
-## Getting started
-* [Getting started with GLFW3 backend on Mac](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Getting-Started-on-Mac)
 
 
 ## Community
