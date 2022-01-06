@@ -6,7 +6,7 @@ If you are starting out and unsure what to do we recommend the following:
 1. Follow one of the getting started guides. If your platform is not there yet, try looking at another guide. Most of the setup is pretty generic.
 2. Once you have a window up and running, go through the [features](#Features) and try adding components to get a feel for how Nuklear works.
 
-In general, the demo folder should contain enough example code to get you started if you are familiar with C/C++.
+In general, the [demo folder](https://github.com/Immediate-Mode-UI/Nuklear/tree/master/demo) should contain enough example code to get you started if you are familiar with C/C++.
 
 # Contents
 * [General](#General)
