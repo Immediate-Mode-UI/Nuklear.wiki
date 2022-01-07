@@ -1,12 +1,12 @@
 This is a list of third-party integrations for use with Nuklear.
 
-Name | Description
----- | -----------
-[raylib-nuklear](https://github.com/robloach/raylib-nuklear) | Nuklear implementation for [raylib](https://raylib.com)
-[nk_pugl_cairo](https://gitlab.com/riribreizh/nk_pugl_cairo) | Use Nuklear with [Pugl](https://github.com/lv2/pugl) configured with [Cairo](https://www.cairographics.org/)
-[nuklear_xcb](https://github.com/griebd/nuklear_xcb) | X backend to use Nuklear with [XCB](https://xcb.freedesktop.org/) and [Cairo](https://www.cairographics.org/)
-[nuklear_sdl_12](https://github.com/RobLoach/nuklear_sdl_12) | [SDL 1.2](https://github.com/libsdl-org/SDL-1.2) support for Nuklear
-[NuklearDotNot](https://github.com/sbarisic/NuklearDotNet) | [.NET](https://en.wikipedia.org/wiki/.NET) bindings for Nuklear
-[nuklear-rust](https://github.com/snuk182/nuklear-rust) | [Rust](https://www.rust-lang.org/) bindings for Nuklear
-[twidgets](https://github.com/taiwins/twidgets) | Create [wayland](https://wiki.archlinux.org/title/wayland) widgets with Nuklear
-[nk.go](https://github.com/golang-ui/nuklear) | [Go](https://go.dev/) bindings for Nuklear
+Name | Integration | Description
+---- | ----------- | -----------
+[raylib-nuklear](https://github.com/robloach/raylib-nuklear) | raylib | Nuklear implementation for [raylib](https://raylib.com)
+[nk_pugl_cairo](https://gitlab.com/riribreizh/nk_pugl_cairo) | cairo | Use Nuklear with [Pugl](https://github.com/lv2/pugl) configured with [Cairo](https://www.cairographics.org/)
+[nuklear_xcb](https://github.com/griebd/nuklear_xcb) | XCB | X backend to use Nuklear with [XCB](https://xcb.freedesktop.org/) and [Cairo](https://www.cairographics.org/)
+[nuklear_sdl_12](https://github.com/RobLoach/nuklear_sdl_12) | SDL 1.2 | [SDL 1.2](https://github.com/libsdl-org/SDL-1.2) support for Nuklear
+[NuklearDotNot](https://github.com/sbarisic/NuklearDotNet) | .NET |  [.NET](https://en.wikipedia.org/wiki/.NET) bindings for Nuklear
+[nuklear-rust](https://github.com/snuk182/nuklear-rust) | Rust |  [Rust](https://www.rust-lang.org/) bindings for Nuklear
+[twidgets](https://github.com/taiwins/twidgets) | Wayland | Create [wayland](https://wiki.archlinux.org/title/wayland) widgets with Nuklear
+[nk.go](https://github.com/golang-ui/nuklear) | Go |  [Go](https://go.dev/) bindings for Nuklear
