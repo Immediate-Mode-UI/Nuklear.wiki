@@ -10,3 +10,4 @@ Name | Integration | Description
 [nuklear-rust](https://github.com/snuk182/nuklear-rust) | Rust |  [Rust](https://www.rust-lang.org/) bindings for Nuklear
 [twidgets](https://github.com/taiwins/twidgets) | Wayland | Create [wayland](https://wiki.archlinux.org/title/wayland) widgets with Nuklear
 [nk.go](https://github.com/golang-ui/nuklear) | Go |  [Go](https://go.dev/) bindings for Nuklear
+[nuklear-glfw-vulkan](https://github.com/m0ppers/nuklear-glfw-vulkan) | Vulkan | Nuklear adapter that does Vulkan rendering
