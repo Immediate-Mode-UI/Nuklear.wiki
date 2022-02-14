@@ -53,6 +53,12 @@ struct nk_font_atlas  *atlas;
 struct nk_font_atlas  *atlas_icon;
 struct nk_font_atlas  *atlas_jap;
 ```
+* For each font: Creating a [`struct nk_font_config`](https://github.com/Immediate-Mode-UI/Nuklear/blob/dfec9f0e43f826ef8c337e1fc0a5900f9aa84c37/src/nuklear.h#L3777) and initializing it with [`nk_font_config()`](https://github.com/Immediate-Mode-UI/Nuklear/blob/dfec9f0e43f826ef8c337e1fc0a5900f9aa84c37/src/nuklear_font.c#L861) (no need to specify font size yet, thus 0)
+```C
+struct nk_font_config cfg_latin = nk_font_config(0);
+struct nk_font_config cfg_icons = nk_font_config(0);
+struct nk_font_config cfg_japan = nk_font_config(0);
+```
 * Creating an array consisting of nk_runes to define which characters should be baked into the atlas
 ```C
 nk_rune ranges_latin[] = {
