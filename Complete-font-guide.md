@@ -279,7 +279,7 @@ pyftsubset NotoSansCJKjp-Regular.otf --unicodes="U+0020-007E, U+00A0-00FF, U+040
 In case of Google's full Noto CJK the size goes from 16MB to 32KB. Now that's a drop!
 
 stb_truetype.h [does not use hinting](https://github.com/nothings/stb/blob/c0c982601f40183e74d84a61237e968dca08380e/stb_truetype.h#L23). As such we can fully strip out all hinting information with `--no-hinting`, dropping the final filesize by an additional 15%.
-We can also specify unicode codepoints with files. For instance, [using this file](https://github.com/FrostKiwi/treasurechest/blob/main/joyo-kanji-unicode-pyftsubset.txt), we can add just the Jōyō kanji for Japanese.
+We can also specify unicode codepoints with files. For instance, [using this file](https://github.com/FrostKiwi/treasurechest#j%C5%8Dy%C5%8D-kanji-unicodes-lists), we can add just the Jōyō kanji for Japanese.
 ```
 pyftsubset NotoSansCJKjp-Regular.otf --unicodes-file=joyo-kanji-unicode-pyftsubset.txt --no-hinting
 ```
