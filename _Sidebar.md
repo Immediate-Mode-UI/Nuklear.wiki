@@ -21,6 +21,11 @@
 * [[Group]]
 * [[Tree]]
 
+### Font management
+* [The basics](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Complete-font-guide)
+* [Font sharpness](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Complete-font-guide#font-sharpness)
+* [Subsetting, compressing, appending to the binary](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Complete-font-guide#subsetting-compressing-appending-to-the-binary)
+
 ### Guides
 * [[Getting Started on Mac]]
 * [[UTF-8 Support]]
