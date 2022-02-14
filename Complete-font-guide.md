@@ -284,8 +284,6 @@ We can also specify unicode codepoints with files. For instance, [using this fil
 pyftsubset NotoSansCJKjp-Regular.otf --unicodes-file=joyo-kanji-unicode-pyftsubset.txt --no-hinting
 ```
 The same goes for icon fonts as well, as mentioned in the Icons chapter above.
-
-This way only the existing icons are shown. Now you may pick out the icons you want to subset by writing down their code points.
 ## Appending to the binary
 We can of course keep the font file on the disk and access it as per usual, but keeping everything in a single program makes for easier deployment. This opens a vast array of "embedded resources" options. Here are a couple ways of doing this:
 
