@@ -40,7 +40,7 @@ You may setup and switch between as many fonts as you wish. Different text sizes
 
 [![](https://raw.githubusercontent.com/FrostKiwi/Nuklear-wiki/main/NotoStyles.png)](https://raw.githubusercontent.com/FrostKiwi/Nuklear-wiki/main/NotoStyles.png)
 
-*Each* variation of font, size, style and requires you to setup and bake them.
+*Each* variation of font, size and  style requires you to setup and bake them.
 If [`NK_INCLUDE_DEFAULT_FONT`](https://github.com/Immediate-Mode-UI/Nuklear/blob/dfec9f0e43f826ef8c337e1fc0a5900f9aa84c37/src/HEADER#L104) is undefined, you are required to setup at least one font. Otherwise your program will hit an assert or SegFault if asserts are disabled. If you use one of the [provided back ends](https://github.com/Immediate-Mode-UI/Nuklear/tree/master/demo), configuring a font consists of:
 * Creating a [struct nk_font](https://github.com/Immediate-Mode-UI/Nuklear/blob/dfec9f0e43f826ef8c337e1fc0a5900f9aa84c37/src/nuklear.h#L3820)
 ```C
