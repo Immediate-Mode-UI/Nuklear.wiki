@@ -266,7 +266,7 @@ Carrying this to the logical conclusion: What is better, default 3x horizontal o
 Not much of a difference in terms of sharpness. So I'd say go with PixelSnap + no oversampling for more memory headroom.
 
 # Subsetting, compressing, appending to the binary
-Font files, especially the ones covering the Chinese, Japanese and Korean Characters (commonly referred to as [CJK](https://en.wikipedia.org/wiki/CJK_characters)), like [Google's Noto in its CJK variants](https://github.com/googlefonts/noto-cjk), quickly become large in size. 20mB font files are rather common if you don't limit yourself to western languages. This clashes with Nuklear's goal of lean, statically compiled nature and the ability to target embedded platforms.
+Font files, especially the ones covering the Chinese, Japanese and Korean Characters (commonly referred to as [CJK](https://en.wikipedia.org/wiki/CJK_characters)), like [Google's Noto in its CJK variants](https://github.com/googlefonts/noto-cjk), quickly become large in size. 20mB font files are rather common if you don't limit yourself to western languages. This clashes with Nuklear's goal of a lean, statically compiled nature and the ability to target embedded platforms.
 Here we have a couple of options to greatly reduce the filesize of the font.
 ## Subsetting fonts using [PyFT's](https://github.com/fonttools/fonttools) subset command
 
