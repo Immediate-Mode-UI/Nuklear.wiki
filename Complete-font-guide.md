@@ -89,7 +89,9 @@ nk_rune ranges_japan[] = {
 ```
 Here you may specify in as much detail as you wish, which Unicode ranges you need. The Unicode ranges do not need to be in ascending order, but the array always needs to end with a zero. Check online the requirements of your target languages. Consider how a user is supposed to interact with your system, so in Japanese maybe you need both Half-Width and Full-Width Kana? Stuff like this. What happens if a user enters a character not existing is discussed in the sub-chapter "Always bake the question mark". Including the whole CJK block for eastern languages may lead to some startup delay, as ~21000 glyph are being baked. Performance is talked about in the sub-chapter "Texture size limits and performance".
 
-For eastern languages check that you pick the correct font-file with the corresponding regional variant. Specifically for Japanese, I provided some more info on this [here](https://github.com/FrostKiwi/treasurechest/blob/main/README.md#regional-variants).
+Specifically for languages using the [CJK](https://en.wikipedia.org/wiki/CJK_characters) block, check that you pick the correct font-file with the corresponding regional variant. I provided some info around this [here](https://github.com/FrostKiwi/treasurechest/blob/main/README.md#regional-variants). If you choose wrong, you may get nasty differences like Chinese character variants appearing in Japanese text and vice-versa:
+
+[![](https://raw.githubusercontent.com/FrostKiwi/Nuklear-wiki/main/sc-vs-jp.png)](https://raw.githubusercontent.com/FrostKiwi/Nuklear-wiki/main/sc-vs-jp.png)
 
 Nuklear also includes [some default functions](https://github.com/Immediate-Mode-UI/Nuklear/blob/dfec9f0e43f826ef8c337e1fc0a5900f9aa84c37/src/nuklear_font.c#L75) to give you those ranges. [nk_font_default_glyph_ranges()](https://github.com/Immediate-Mode-UI/Nuklear/blob/dfec9f0e43f826ef8c337e1fc0a5900f9aa84c37/src/nuklear_font.c#L75) gives you ASCII + Umlaute for German and other European languages, [nk_font_chinese_glyph_ranges()](https://github.com/Immediate-Mode-UI/Nuklear/blob/dfec9f0e43f826ef8c337e1fc0a5900f9aa84c37/src/nuklear_font.c#L81) ASCII + most of the CJK block, [nk_font_cyrillic_glyph_ranges()](https://github.com/Immediate-Mode-UI/Nuklear/blob/dfec9f0e43f826ef8c337e1fc0a5900f9aa84c37/src/nuklear_font.c#L94) ASCII + Cyrillic + Extended Cyrillic and [nk_font_korean_glyph_ranges()](https://github.com/Immediate-Mode-UI/Nuklear/blob/dfec9f0e43f826ef8c337e1fc0a5900f9aa84c37/src/nuklear_font.c#L106) for ASCII + Korean + Their CJK block requirements.
 * Assign those ranges to their respective fonts and configure other font options you may want to. (Those options are discussed in detail below)
@@ -107,7 +109,7 @@ cfg_japan.pixel_snap = true;
 ```
 * For each font:
   * Call the `_font_stash_begin()` of your back end implementation whilst specifying the target font_atlas
-  * Assign the font-file to your the backing process whilst specifying it's size and the config. There are many ways to provide the font-file, discussed in the last chapter 
+  * Assign the font-file to the backing process whilst specifying it's size and the config. There are many ways to provide the font-file, discussed in the last chapter 
   * call `_font_stash_end()` of your back end implementation to start the baking process
 ```C
 nk_glfw3_font_stash_begin(glfw, &atlas);
@@ -128,7 +130,7 @@ japan = nk_font_atlas_add_from_memory(
     NotoSansCJKjp_Regular_otf.size, 40.25, &cfg_japan);
 nk_glfw3_font_stash_end(glfw);
 ```
-* Optionally enable the Nuklear-drawn mouse cursor by calling providing any of the atlases used
+* Optionally enable the Nuklear-drawn mouse cursor by providing any of the baked atlases as a parameter
   * If you do this, please remember to disable the real hardware drawn cursor and if you have V-Sync enabled, the mouse cursor will lag one frame behind, creating a sloppy mouse feel
 ```C
 nk_style_load_all_cursors(ctx, atlas->cursors);
@@ -144,7 +146,7 @@ The workflow for icons is identical if you are happy with single-color icons. Ge
 
 [![](https://raw.githubusercontent.com/FrostKiwi/Nuklear-wiki/main/config_icons.png)](https://raw.githubusercontent.com/FrostKiwi/Nuklear-wiki/main/config_icons.png)
 
-You can usually find the desired code points [online on the font's preview pages](https://fontawesome.com/icons/battery-three-quarters?s=solid) or you can inspect the font with [fontforge](https://github.com/fontforge/fontforge) and find the code points that way. Set the Encoding view in fontforge to "Compact".
+You can usually find the desired code points [online on the font's preview pages](https://fontawesome.com/icons/battery-three-quarters?s=solid) or you can inspect the font with [fontforge](https://github.com/fontforge/fontforge) and find the code points that way. Set the Encoding view in fontforge to "Compact". This way only the included glyphs are shown and not a huge empty table.
 
 [![](https://raw.githubusercontent.com/FrostKiwi/Nuklear-wiki/main/compact.png)](https://raw.githubusercontent.com/FrostKiwi/Nuklear-wiki/main/compact.png)
 
@@ -259,7 +261,7 @@ to this:
 
 [![](https://raw.githubusercontent.com/FrostKiwi/Nuklear-wiki/main/Pixelsnap_comparison.gif)](https://raw.githubusercontent.com/FrostKiwi/Nuklear-wiki/main/Pixelsnap_comparison.gif)
 
-The pro of doing this, is improved sharpness by forcing all glyphs to be pixel aligned. Otherwise, when placing glyphs as defined by the sub-pixel positions of the font, the GPU's bilinear filtering interpolates the pixel values and the sharpness decreases if a glyph has a particularly unlucky sub-pixel placement in a string. The sharpness improvement is especially visible in the "lis" of the world "English" and 語. Moreover this prevents small sampling artefacts in the case of no oversampling and non-pixel aligned glyphs. Eg. the "h" in "English" and "a" in "...and J" appear to be cut off at the right side. The con of doing this, is that it changes the character spacing as defined by the font, visualized by the horizontal "jumping" you see in the gif. The icons remain unaffected, since the first character of a string is always placed on an integer coordinate and the icons are a single character.
+The pro of doing this, is improved sharpness by forcing all glyphs to be pixel aligned. Otherwise, when placing glyphs as defined by the sub-pixel positions of the font, the GPU's bilinear filtering interpolates the pixel values and the sharpness decreases if a glyph has a particularly unlucky sub-pixel placement in a string. The sharpness improvement is especially visible in the "lis" of the word "English" and 語. Moreover this prevents small sampling artefacts in the case of no oversampling and non-pixel aligned glyphs. Eg. the "h" in "English" and "a" in "...and J" appear to be cut off at the right side. The con of doing this, is that it changes the character spacing as defined by the font, visualized by the horizontal "jumping" you see in the gif. The icons remain unaffected, since the first character of a string is always placed on an integer coordinate and the icons are a single character.
 
 [As mentioned by the documentation](https://github.com/Immediate-Mode-UI/Nuklear/blob/dfec9f0e43f826ef8c337e1fc0a5900f9aa84c37/src/nuklear.h#L3792), oversampling should be disabled if Pixel snap is enabled. (Contrary to the doc, only horizontal oversampling *needs* be this disabled. Though mixing vertical oversampling and pixel snap is a use case I don't see the upside of) If horizontal oversampling is enabled, then the GPU has actually something to sample against when doing bilinear interpolation, cutting down on the perceived sharpness loss and eliminating the cut-off artefact if no pixel snap is used. But you pay with 3x GPU memory cost. As already mentioned, [Nuklear's default font config](https://github.com/Immediate-Mode-UI/Nuklear/blob/dfec9f0e43f826ef8c337e1fc0a5900f9aa84c37/src/nuklear_font.c#L861) enables 3x horizontal oversampling, which seems to be a good sweet spot. Enabling Pixel snap together with horizontal oversampling barely changes sharpness, but still messes with Glyph positioning. It is thus discouraged as per the doc.
 
