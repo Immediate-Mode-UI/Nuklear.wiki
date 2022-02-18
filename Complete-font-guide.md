@@ -36,7 +36,7 @@ Theoretically nothing stops you from saving the atlas as an image file and inclu
 ### Real time font baking
 Nuklear is fully aware of every unicode codepoint it requires. After building the command queue, but before rendering it, a call to stb_truetype could be made to bake the needed Glyphs. On the backend side this update could be pushed with glTexSubImage2D() in the case of OpenGL to update the GPU texture. This would remove the need to bake huge atlases to cover the vast character possibilities in non-western languages.
 ## Configuring the font
-You may setup and switch between as many fonts as you wish. Different text sizes are treated as their own separate fonts. Styles (italic, bold, etc.) are also treated as their own fonts! Different font styles are usually provided by different font files.
+You may setup and switch between as many fonts as you wish. Different text sizes are treated as their own separate fonts. Styles (italics, bold, etc.) are also treated as their own fonts! Different font styles are usually provided by different font files. (Sometimes there is no italics font variant and font systems are supposed to derive their own, refered as [synthetic fallback](https://gankra.github.io/blah/text-hates-you/#style-is-part-of-the-font-except-when-its-not). This is not possible with Nuklear + TrueType. So if you require specific styles make sure the font provides them.)
 
 [![](https://raw.githubusercontent.com/FrostKiwi/Nuklear-wiki/main/NotoStyles.png)](https://raw.githubusercontent.com/FrostKiwi/Nuklear-wiki/main/NotoStyles.png)
 
