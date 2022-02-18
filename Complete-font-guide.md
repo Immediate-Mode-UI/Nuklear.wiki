@@ -89,7 +89,7 @@ nk_rune ranges_japan[] = {
 ```
 Here you may specify in as much detail as you wish, which Unicode ranges you need. The Unicode ranges do not need to be in ascending order, but the array always needs to end with a zero. Check online the requirements of your target languages. Consider how a user is supposed to interact with your system, so in Japanese maybe you need both Half-Width and Full-Width Kana? Stuff like this. What happens if a user enters a character not existing is discussed in the sub-chapter "Always bake the question mark". Including the whole CJK block for eastern languages may lead to some startup delay, as ~21000 glyph are being baked. Performance is talked about in the sub-chapter "Texture size limits and performance".
 
-Specifically for languages using the [CJK](https://en.wikipedia.org/wiki/CJK_characters) block, check that you pick the correct font-file with the corresponding regional variant. I provided some info around this [here](https://github.com/FrostKiwi/treasurechest/blob/main/README.md#regional-variants). If you choose wrong, you may get nasty differences like Chinese character variants appearing in Japanese text and vice-versa:
+Specifically for languages using the [CJK](https://en.wikipedia.org/wiki/CJK_characters) block, check that you pick the correct font-file with the corresponding regional character variants. I provided some info around this [here](https://github.com/FrostKiwi/treasurechest/blob/main/README.md#regional-variants). If you choose wrong, you may get nasty differences like Chinese character variants appearing in Japanese text and vice-versa:
 
 [![](https://raw.githubusercontent.com/FrostKiwi/Nuklear-wiki/main/sc-vs-jp.png)](https://raw.githubusercontent.com/FrostKiwi/Nuklear-wiki/main/sc-vs-jp.png)
 
