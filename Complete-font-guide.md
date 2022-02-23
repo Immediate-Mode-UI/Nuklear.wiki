@@ -109,7 +109,7 @@ cfg_japan.pixel_snap = true;
 ```
 * For each font:
   * Call the `_font_stash_begin()` of your back end implementation whilst specifying the target font_atlas
-  * Assign the font-file to the backing process whilst specifying it's size and the config. There are many ways to provide the font-file, discussed in the last chapter 
+  * Assign the font-file to the backing process whilst specifying the desired font size (eg 27.5) and the font config struct. There are many ways to provide the font-file, discussed in the last chapter 
   * call `_font_stash_end()` of your back end implementation to start the baking process
 ```C
 nk_glfw3_font_stash_begin(glfw, &atlas);
