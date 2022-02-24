@@ -38,6 +38,7 @@
 * [[Allegro 5]]
 * [[D3D 9]]
 * [[D3D 11]]
+* [[D3D 12]]
 * [[GDI]]
 * [[GDIP]]
 * [[GLFW (OpenGL 2)]]
