@@ -19,7 +19,7 @@ In general, the [demo folder](https://github.com/Immediate-Mode-UI/Nuklear/tree/
   * [Layout](#Layout)
   * [Input](#Input)
   * [Images](#Images)
-  * [Font management](#Font-management)
+  * [Font management](#font-management)
   * [Skinning](#Skinning)
 * [Gallery](#Gallery)
 
