@@ -59,7 +59,7 @@ struct nk_font_config cfg_latin = nk_font_config(0);
 struct nk_font_config cfg_icons = nk_font_config(0);
 struct nk_font_config cfg_japan = nk_font_config(0);
 ```
-* Creating an array consisting of nk_runes to define which characters should be baked into the atlas. **Make sure you don't allocate this nk_rune array on the stack, but malloc() some space for it or put it into a struct you to extend the array's scope until the rendering. If you render Nuklear from a different function or thread. Nuklear just gets the nk_rune array pointer and will not be able to find ranges_latin, as a result showing either the fallback character or crash!**
+* Creating an array consisting of nk_runes to define which characters should be baked into the atlas. **Make sure you don't allocate this nk_rune array on the stack, but malloc() some space for it or put it into a struct to extend the array's scope until the rendering, if you render Nuklear from a different function or thread. Nuklear just gets the nk_rune array pointer and will not be able to find ranges_latin, as a result showing either the fallback character or crash!**
 ```C
 nk_rune ranges_latin[] = {
     0x0020, 0x007E,    	/* Ascii */
