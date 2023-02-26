@@ -30,8 +30,8 @@ In general, the [demo folder](https://github.com/Immediate-Mode-UI/Nuklear/tree/
 
 
 ## Backends
-Nuklear is a backend agnostic library, which means you need to provide a backend(opengl, vulkan, sdl, glfw, etc) and some plumbing for nuklear before you can actually display things on the screen. 
-* In de [demo](https://github.com/Immediate-Mode-UI/Nuklear/tree/master/demo) folder you will find examples for some of the most popular backends. You can use these files to easily integrate Nuklear in your existing project, or copy/learn whats needed. 
+Nuklear is a backend agnostic library, which means you need to provide a backend (opengl, vulkan, sdl, glfw, etc) and some plumbing for nuklear before you can actually display things on the screen. 
+* In the [demo](https://github.com/Immediate-Mode-UI/Nuklear/tree/master/demo) folder you will find examples for some of the most popular backends. You can use these files to easily integrate Nuklear in your existing project, or copy/learn whats needed. 
 * In the [Getting started](#Getting-started) section you will find guides on how to setup nuklear with a backend from scratch _(note: these guides are still in the making)_.
 
 ### What does a backend need to provide
@@ -52,7 +52,7 @@ A backend needs to do a couple of things:
 
 ## Display elements:
 * [Label & Text](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Label)
-* [Progressbar](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Progress-Bar)
+* [Progress Bar](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Progress-Bar)
 * [Charts](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Chart)
 * [Menu](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Menu)
 * [Context menu](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Contextual)
