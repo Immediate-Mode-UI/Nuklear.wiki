@@ -30,9 +30,9 @@ In general, the [demo folder](https://github.com/Immediate-Mode-UI/Nuklear/tree/
 
 
 ## Backends
-Nuklear is a backend agnostic library, which means you need to provide a backend (opengl, vulkan, sdl, glfw, etc) and some plumbing for nuklear before you can actually display things on the screen. 
+Nuklear is a backend agnostic library, which means you need to provide a backend (opengl, vulkan, sdl, glfw, etc) and some plumbing for Nuklear before you can actually display things on the screen. 
 * In the [demo](https://github.com/Immediate-Mode-UI/Nuklear/tree/master/demo) folder you will find examples for some of the most popular backends. You can use these files to easily integrate Nuklear in your existing project, or copy/learn whats needed. 
-* In the [Getting started](#Getting-started) section you will find guides on how to setup nuklear with a backend from scratch _(note: these guides are still in the making)_.
+* In the [Getting started](#Getting-started) section you will find guides on how to setup Nuklear with a backend from scratch _(note: these guides are still in the making)_.
 
 ### What does a backend need to provide
 _in progress_
@@ -83,7 +83,7 @@ Various components support images (buttons, labels, comboboxes). There is also t
 * [Subsetting, compressing, appending to the binary](https://github.com/Immediate-Mode-UI/Nuklear/wiki/Complete-font-guide#subsetting-compressing-appending-to-the-binary)
 
 ## Skinning
-You can change the look and feel of nuklear to whatever you like. Take a look at the [skinning](https://github.com/Immediate-Mode-UI/Nuklear/blob/master/example/skinning.c) example to see how. In short, you can access the `nk_context.style` variable to change the look and feel of various components. 
+You can change the look and feel of Nuklear to whatever you like. Take a look at the [skinning](https://github.com/Immediate-Mode-UI/Nuklear/blob/master/example/skinning.c) example to see how. In short, you can access the `nk_context.style` variable to change the look and feel of various components. 
 
 # Gallery
 See https://github.com/Immediate-Mode-UI/Nuklear/issues/251 for some user submitted content.
