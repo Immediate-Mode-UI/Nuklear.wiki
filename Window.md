@@ -9,7 +9,7 @@
 
 ![](http://i.imgur.com/l8Ns5y2.png)
 
-If you use the NK_WINDOW_CLOSABLE flag the end user will be able to close the window, you can check to see if a window has been closed and even re-open (or show) a window.
+If you use the `NK_WINDOW_CLOSABLE` flag the end user will be able to close the window, you can check to see if a window has been closed and even re-open (or show) a window.
 
 
 This trivial example add to a counter when the window has been closed by the user, after a short while the window is then shown again.
