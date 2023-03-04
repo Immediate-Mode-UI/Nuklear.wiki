@@ -43,8 +43,8 @@ A backend needs to do a couple of things:
 
 
 ## Community
-* [Github issues page](https://github.com/Immediate-Mode-UI/Nuklear/issues) for bug reports, feature requests, idea's, etc. 
-* [Discord](https://discord.gg/r27Ze67R) for general discussion
+* [GitHub issues page](https://github.com/Immediate-Mode-UI/Nuklear/issues) for bug reports, feature requests, idea's, etc. 
+* [Discord](https://discord.com/invite/M3QKFsUdaV) for general discussion
 
 # Features
 ## Basics
