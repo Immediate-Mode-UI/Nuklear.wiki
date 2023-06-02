@@ -11,4 +11,4 @@ Name | Integration | Description
 [twidgets](https://github.com/taiwins/twidgets) | Wayland | Create [wayland](https://wiki.archlinux.org/title/wayland) widgets with Nuklear
 [nk.go](https://github.com/golang-ui/nuklear) | Go |  [Go](https://go.dev/) bindings for Nuklear
 [nuklear-glfw-vulkan](https://github.com/m0ppers/nuklear-glfw-vulkan) | Vulkan | Nuklear adapter that does Vulkan rendering
-[sdl_nk](https://github.com/benjcal/sdl_nk/blob/main/sdl_nk.h) | SDL 2 | Nuklear [SDL 2](https://wiki.libsdl.org/SDL2/FrontPage) and [Cairo](https://www.cairographics.org/) integration 
+[sdl_nk](https://github.com/benjcal/sdl_nk) | SDL 2 | Nuklear [SDL 2](https://wiki.libsdl.org/SDL2/FrontPage) and [Cairo](https://www.cairographics.org/) integration 
