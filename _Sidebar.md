@@ -31,21 +31,16 @@
 * [[UTF-8 Support]]
 
 ### Renderers
-* [[SDL OpenGL 2)]]
-* [[SDL (OpenGL 3)]]
-* [[SFML (OpenGL 2)]]
-* [[SFML (OpenGL 3)]]
-* [[Allegro 5]]
+* [[SDL]]
+* [[SFML]]
+* [[Allegro]]
 * [[D3D 9]]
 * [[D3D 11]]
 * [[D3D 12]]
 * [[GDI]]
 * [[GDIP]]
-* [[GLFW (OpenGL 2)]]
-* [[GLFW (OpenGL 3)]]
+* [[GLFW]]
 * [[X11]]
-* [[X11 (OpenGL 2)]]
-* [[X11 (OpenGL 3)]]
 
 ### Contributions
 * [[Applications]]
