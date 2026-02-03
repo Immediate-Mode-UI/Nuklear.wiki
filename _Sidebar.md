@@ -43,5 +43,4 @@
 * [[X11]]
 
 ### Contributions
-* [[Applications]]
 * [[Integrations]]
