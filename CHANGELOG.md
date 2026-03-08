@@ -1,4 +1,4 @@
-In [#909](https://github.com/Immediate-Mode-UI/Nuklear/pull/909) , the CHANGELOG was opted to be removed from the source code. Moving forwards, the changelog will be associated with the releases, and an archived edition is here.
+In [#909](https://github.com/Immediate-Mode-UI/Nuklear/pull/909) , the CHANGELOG was opted to be removed from the source code. Moving forwards, the changelog will be associated with [each release](https://github.com/Immediate-Mode-UI/Nuklear/releases). For historical purposes, an archived edition is captured here...
 
 ```c
 /// ## Changelog
