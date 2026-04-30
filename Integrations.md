@@ -18,6 +18,7 @@ Name | Binding | Description
 [sokol_nuklear.h](https://github.com/floooh/sokol/blob/master/util/sokol_nuklear.h) | [Sokol](https://github.com/floooh/sokol) | Use Nuklear with the Sokol minimal cross-platform standalone C headers
 [pntr_nuklear](https://github.com/RobLoach/pntr_nuklear) | [pntr](https://github.com/RobLoach/pntr) | Minimalist platform-agnostic software-rendering system
 [nuklear_rgfw](https://github.com/ColleagueRiley/nuklear_rgfw) | [RGFW](https://github.com/ColleagueRiley/RGFW) | Cross platform lightweight single-header simple-to-use window abstraction library
+[nuklear-quickdraw](https://github.com/CamHenlin/nuklear-quickdraw) | Nuklear for Classic Macintosh
 
 ### Libraries
 
