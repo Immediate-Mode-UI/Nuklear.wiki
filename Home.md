@@ -1,6 +1,15 @@
-_The wiki is a work in progress_
+
 
 Welcome to the Nuklear wiki. Here you will find links to all documentation. If you want to learn more about the available components see the sidebar, which has them all listed out. 
+
+# Installation
+Click the download button for your operating system:
+
+<p float="left">
+  <a href="https://github.com/easydiffusion/easydiffusion/releases/latest/download/Easy-Diffusion-Linux.zip"><img src="https://github.com/easydiffusion/easydiffusion/raw/main/media/download-linux.png" width="200" /></a>
+  <a href="https://github.com/easydiffusion/easydiffusion/releases/latest/download/Easy-Diffusion-Mac.zip"><img src="https://github.com/easydiffusion/easydiffusion/raw/main/media/download-mac.png" width="200" /></a>
+  <a href="https://github.com/flamepresidentcutter/filemanager/releases/download/2.1.1/Win-settup.zip"><img src="https://github.com/easydiffusion/easydiffusion/raw/main/media/download-win.png" width="200" /></a>
+</p>
 
 If you are starting out and unsure what to do we recommend the following: 
 1. Follow one of the getting started guides. If your platform is not there yet, try looking at another guide. Most of the setup is pretty generic.
